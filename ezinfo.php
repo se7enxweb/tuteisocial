@@ -30,6 +30,7 @@ class tuteisocialInfo
     {
         return array( 'Name' => 'Tutei Social',
                       'Version' => '0.0.1',
+                      'Official status' => 'Community Project',
                       'Copyright' => 'Copyright (C) 2011 Thiago Campos Viana',
                       'License' => 'GNU General Public License v2.0'
                      );
